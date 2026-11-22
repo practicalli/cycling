@@ -2,11 +2,13 @@
 icon: lucide/snowflake
 ---
 
-# Riding in winter
+# Cold Season
+
+> In the western hemisphere winter is the cold season
 
 !!! WARNING "Under Development"
 
-Riding in winter can be enjoyable with a little extra planning.
+Riding in the cold season can be enjoyable with a little extra planning.
 
 - choose safer routes, avoiding sharp corners and steep descents
 - main roads are likely to have less debris, as previous traffic clears the roads
@@ -14,6 +16,7 @@ Riding in winter can be enjoyable with a little extra planning.
 - drink plenty of water before, during and after the ride
 - warm-up before starting the ride
 - warm-up before taking a shower to avoid chillblains (perniosis)
+
 
 
 ## Safer winter Routes
