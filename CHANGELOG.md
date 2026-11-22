@@ -19,6 +19,7 @@
 - build(zensical): 🔧 add repo_url so view-edit buttons display
 - docs(equipment): ✏️ add warning of low battery power in cold conditions
 - docs(training): ♻️ rename winter to cold-season to universally relevant
+- docs(equipment): 📝 start cold season bike setup page
 
 
 ### Updated

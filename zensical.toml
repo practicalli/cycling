@@ -64,6 +64,7 @@ nav = [
     { "Lights" = "equipment/lights.md" },
     { "Fuel" = "equipment/fuel.md" },
     { "Computers & Sensors" = "equipment/computers-sensors.md" },
+    { "Cold Season Bike" = "equipment/cold-season-bike.md" },
     { "Tyres" = "equipment/tyres.md" },
     # { "Wheels" = "equipment/wheels.md" },
     # { "Gear train" = "equipment/gear-train.md" },
