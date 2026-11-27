@@ -92,6 +92,37 @@ Vital statistics
 - Steepest gradient: 10%
 
 
+## Old Terrys Lodge
+
+![Old Terrys Lodge Road location map](https://github.com/practicalli/graphic-design/blob/live/cycling/hill-climb-kent-old-terrys-lodge-map.png?raw=true){align=right loading=lazy style="height:250px"}
+
+
+A sharp turn off Pilgrims Way and its straight into the climb, ramping straight up to 8-10% for the first 300 meters.
+
+A respite for the next 50 meters at a modest 4-5%, before the next 200 meters at 6%.
+
+Another brief chance to catch your breath before pushing the next 300 meters a 7%.
+
+The end is almost in sight and tapers off for the last 200 meters, giving enough breath to shout about your victory over the climb.
+
+| Length | Average gradient | Steepest 100m | Total ascent |
+| ------ | ---------------- | ------------- | ------------ |
+| 1.3 km |             5.4% |          9.7% |        127 m |
+
+
+![Old Terrys Lodge Road elevation](https://github.com/practicalli/graphic-design/blob/live/cycling/hill-climb-kent-old-terrys-lodge-elevation.png?raw=true){loading=lazy}
+
+
+Climbing times:
+
+| 07 km/h  | 11 km/h  | 15 km/h  | 19 km/h  |
+| -------- | -------- | -------- | -------- |
+| 00:11:17 | 00:07:11 | 00:05:16 | 00:04:09 |
+
+
+[Climbfinder: Exedown Hill from Old Terrys Lodge Road](https://climbfinder.com/en/climbs/exedown-hill-old-terry-s-lodge-road){target=_blank .md-button}
+
+
 ## Toys Hill
 
 Tackle the second highest mountain in Kent.
@@ -227,6 +258,10 @@ Vital statistics
 
 
 ## Hogtrough Hill
+
+
+## Exedown Hill
+
 
 
 ---

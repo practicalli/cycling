@@ -20,6 +20,7 @@
 - docs(equipment): ✏️ add warning of low battery power in cold conditions
 - docs(training): ♻️ rename winter to cold-season to universally relevant
 - docs(equipment): 📝 start cold season bike setup page
+- docs(routes): 🏔️ old terrys lodge hill climb
 
 
 ### Updated
