@@ -21,6 +21,7 @@
 - docs(training): ♻️ rename winter to cold-season to universally relevant
 - docs(equipment): 📝 start cold season bike setup page
 - docs(routes): 🏔️ old terrys lodge hill climb
+- docs(training): 🔗 update chilblains external site, add kit and bike setup pages
 
 
 ### Updated

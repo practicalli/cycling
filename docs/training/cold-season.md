@@ -15,8 +15,10 @@ Riding in the cold season can be enjoyable with a little extra planning.
 - wear breathable layers to keep warm without getting wet
 - drink plenty of water before, during and after the ride
 - warm-up before starting the ride
-- warm-up before taking a shower to avoid chillblains (perniosis)
+- warm-up before taking a shower to avoid chilblains ([Perniosis](https://www.nhs.uk/conditions/chilblains/){target=_blank})
 
+[Cold & Wet weather kit](../equipment/clothes/#cold-wet-weather-kit){target=_blank .md-button}
+[Cold Season Bicycle Setup](../equipment/cold-season-bike.md){target=_blank .md-button}
 
 
 ## Safer winter Routes
