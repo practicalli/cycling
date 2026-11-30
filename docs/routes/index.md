@@ -6,22 +6,39 @@ icon: lucide/bike
 
 Cycling allows you to explore much greater distances than walking or running.
 
-A good [route](curated-routes.md) and a [cycle computer](../equipment/computers-sensors.md) make exploring simple and enjoyable.
+A good route and a [cycle computer](../equipment/computers-sensors.md) make exploring simple and enjoyable.
 
-Routes can be found on [Ride With GPS](https://ridewithgps.com/), [Strava](https://www.strava.com/), [Komoot](https://www.komoot.com/), etc.
+[Design your own routes](./route-planning.md) using and share them publicly or with friends. Create events to allow people to register interest or attendance.
 
-Design your own routes using [Ride With GPS](https://ridewithgps.com/) and share them publicly or with friends.
-
-!!! TIP "Computers can take you home"
-    Most cycling computers can generate a route on the fly to take you home or back to a designated place.
-
-    If you get tired of a route or simply need to get home quickly, then this feature is very valuable.
-
-
-[Curated Rides by Team Rocket](curated-routes.md){target=_blank .md-button}
-
-[Route Planning Tips by Team Rocket](route-planning.md){target=_blank .md-button}
+![RideWithGPS example event](https://github.com/practicalli/graphic-design/blob/live/cycling/event-last-sunday-2026.png?raw=true){loading=lazy}
 
 [Cycling Events](../events/index.md){target=_blank .md-button}
-
 [Team Rocket Experiences](../events/experiences.md){target=_blank .md-button}
+
+## Curated Routes
+
+Team Rocket has created several hundred routes whch cover [South East England](./south-east-england.md), especially [100km plus rides](./100km-plus.md), [Seaside rides](./seaside.md) and [1 day tours](./one-day-tours.md)
+
+
+### Favourite routes
+
+These routes provide a good workout without completely exhausting the body, with a nice cafe along the way.
+
+[Archive Cafe via BugsHill & Woldingham](https://ridewithgps.com/routes/52785852){target=_blank .md-button}
+
+[Chiddingstone Cafe](https://ridewithgps.com/routes/52396047){target=_blank .md-button}
+
+
+### Route Collections
+
+RideWithGPS is an excellent tool for creating routes and organising them into 'Collections', usually by a theme.
+
+[Rocket Winter Collection](https://ridewithgps.com/collections/12250643){target=_blank .md-button}
+[Rocket Hill Climbing Collection](https://ridewithgps.com/collections/10951490){target=_blank .md-button}
+
+[Rocket Kent Regulars Collection](https://ridewithgps.com/collections/12305944){target=_blank .md-button}
+[Rocket 100km+ Rides Collection](https://ridewithgps.com/collections/5584397){target=_blank .md-button}
+
+
+??? TIP "Cycling Computer can take you home"
+    Should a ride be abandoned a cycle computer can generate a route to take you home or a designated place.

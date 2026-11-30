@@ -10,21 +10,20 @@ Common sites for creating and sharing routes include:
 
 - [Ride With GPS](https://ridewithgps.com/) to view, share, edit & create new routes.
 - [Komoot](https://www.komoot.com/) view, share, edit & create new routes.
-- [Climb Finder](https://climbfinder.com/) - satistics and visuals for a large collection of hills.
+- [Strava](https://www.strava.com/) shows routes and ride history, personal bests, export routes as GPX.
+- [Climb Finder](https://climbfinder.com/) - statistics and visuals for a large collection of hills.
 - [BikeClimbs](https://bikeclimbs.com/) - top bike climbs by country (has links for VeloViewer, Google Street View and Strava)
-- [Strava](https://www.strava.com/) shows routes and ride history, personal bests, etc.
 - [Interactive Hill Climb Calculator](https://www.broleur.com/hill-climb-calculator/) - calculate hill climb time based on assumed effort
 
-??? INFO "Free Accounts or Subscription required for most features"
-    Route planning sites provide basic features without subscription, although to save changes will require a free account.  A subscription is required to access the full range of features for each site.
-
-!!! TIP "RideWithGPS App useful for viewing & pinning routes"
-    A subscription to RideWithGPS is required if you wish to save route edits or any other action other than viewing and sharing a route.
+??? INFO "Free Account required"
+    Route planning sites provide select features via a free account. A paid subscription is required to access the full range of features for each site.
 
 
 ## Ride With GPS
 
-The [Ride With GPS website](https://ridewithgps.com) can be used to create any number of routes with a free account (TODO: check if there is actually a limit).
+The [Ride With GPS website](https://ridewithgps.com) can be used to create any number of routes with a free account.
+
+<!-- TODO: is there a maximum number of routes that can be created with a free RideWithGPS account -->
 
 Use the "Route Planner" tool on the website to create a route from scratch, or open an existing ride or route for editing.
 

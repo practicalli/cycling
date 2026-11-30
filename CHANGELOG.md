@@ -43,6 +43,7 @@
 - build(zensical): 🔧 disable left side navigation sections
 - docs(routes) ✏️ tools for finding and climbing hills
 - ci(docs): 🔧 update setup-uv to 10.3.3 release
+- docs(routes): ♻️ split curated routes into individual pages
 
 ## 2026-08-23
 

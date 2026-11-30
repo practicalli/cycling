@@ -84,7 +84,10 @@ nav = [
   { "Routes" = [
     "routes/index.md",
     { "Planning" = "routes/route-planning.md" },
-    { "Curated Routes" = "routes/curated-routes.md" },
+    { "South East England" = "routes/south-east-england.md" },
+    { "100km Plus" = "routes/100km-plus.md" },
+    { "Seaside" = "routes/seaside.md" },
+    { "One Day Tour" = "routes/one-day-tours.md" },
     { "Cafe" = "routes/cafe.md" },
     { "Hill Challenges" = [
       "routes/hills/index.md",
