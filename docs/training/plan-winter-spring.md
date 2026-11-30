@@ -10,7 +10,12 @@ It is important to understand your current ability, to assess if you should do m
 
 The plan is based on preparing for a 1 day ride, covering 160 km and climbing 2,250 meters (e.g. [Dragon Ride Medio Fondo](https://www.dragonride.co.uk/medio-fondo-157km/))
 
-[Collection of Training Routes - Ride With GPS](https://ridewithgps.com/collections/8371985){target=_blank .md-button}
+[Rocket Winter Collection](https://ridewithgps.com/collections/12250643){target=_blank .md-button}
+[Rocket Hill Climbing Collection](https://ridewithgps.com/collections/10951490){target=_blank .md-button}
+
+[Rocket Kent Regulars Collection](https://ridewithgps.com/collections/12305944){target=_blank .md-button}
+[Rocket 100km+ Rides Collection](https://ridewithgps.com/collections/5584397){target=_blank .md-button}
+
 
 > NOTE: running or other high intensity activities can be substituted for some cycling activities, especially during winter months.
 
