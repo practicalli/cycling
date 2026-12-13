@@ -44,6 +44,7 @@
 - docs(routes) ✏️ tools for finding and climbing hills
 - ci(docs): 🔧 update setup-uv to 10.3.3 release
 - docs(routes): ♻️ split curated routes into individual pages
+- docs(routes): ✏️ expanded Box Hill info, added map & elevation
 
 ## 2026-08-23
 
