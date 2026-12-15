@@ -8,7 +8,8 @@ To get better at climbing hills on a bicycle requires regular practice. As well 
 
 The more hills that climbed, the more the physical and mental self becomes accustom to climbing.
 
-[Hill Climb Challenges](../routes/hills/index.md){target=_blank .md-button}
+[🚀 Rocket Hill Climbing routes](https://ridewithgps.com/collections/10951490){target=_blank .md-button}
+[Hill Climb Profiles](../routes/hills/index.md){target=_blank .md-button}
 
 ## Cadence
 

@@ -24,20 +24,20 @@ Team Rocket has created several hundred routes whch cover [South East England](.
 
 These routes provide a good workout without completely exhausting the body, with a nice cafe along the way.
 
-[Archive Cafe via BugsHill & Woldingham](https://ridewithgps.com/routes/52785852){target=_blank .md-button}
+[🚀 Archive Cafe via BugsHill & Woldingham](https://ridewithgps.com/routes/52785852){target=_blank .md-button}
 
-[Chiddingstone Cafe](https://ridewithgps.com/routes/52396047){target=_blank .md-button}
+[🚀 Chiddingstone Cafe](https://ridewithgps.com/routes/52396047){target=_blank .md-button}
 
 
 ### Route Collections
 
 RideWithGPS is an excellent tool for creating routes and organising them into 'Collections', usually by a theme.
 
-[Rocket Winter Collection](https://ridewithgps.com/collections/12250643){target=_blank .md-button}
-[Rocket Hill Climbing Collection](https://ridewithgps.com/collections/10951490){target=_blank .md-button}
+[🚀 Rocket Winter Collection](https://ridewithgps.com/collections/12250643){target=_blank .md-button}
+[🚀 Rocket Hill Climbing Collection](https://ridewithgps.com/collections/10951490){target=_blank .md-button}
 
-[Rocket Kent Regulars Collection](https://ridewithgps.com/collections/12305944){target=_blank .md-button}
-[Rocket 100km+ Rides Collection](https://ridewithgps.com/collections/5584397){target=_blank .md-button}
+[🚀 Rocket Kent Regulars Collection](https://ridewithgps.com/collections/12305944){target=_blank .md-button}
+[🚀 Rocket 100km+ Rides Collection](https://ridewithgps.com/collections/5584397){target=_blank .md-button}
 
 
 ??? TIP "Cycling Computer can take you home"
