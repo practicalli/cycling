@@ -43,6 +43,7 @@ Most cycling clubs have social rides that are welcoming to new or less experienc
 
 2027
 
+- February 27: [Cutty Sark: The Way to the Sea - 209km](https://www.audax.uk/event-details?id=14757){target=_blank}
 - February TBC: [Hell Of The Ashdown](https://www.helloftheashdown.cc/)
 - March 06: [York Leeds York](https://velo29events.com/sportives/york-leeds-york-sportive/) 74-176km
 - 13 March: [Daffodils Sportive](https://velo29events.com/sportives/daffodils-sportive/) Thirsk, North Yorkshire 54-137km

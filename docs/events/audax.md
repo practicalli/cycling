@@ -17,7 +17,20 @@ Audax UK Rides are included in annual championships and specific rides qualify o
 The rides are not supported, except for optional refreshments at the start or end of the ride.  Riders should be comfortable fixing minor issues with their bike (e.g. punctures).
 
 
-### Kent Invicta Hilly 50
+## The Way to the Sea
+
+209Km cycling event starting from Cutty Sark Gardens, London.
+
+- Date: Sat, 27 Feb 2027
+- Time: 07:30 to finish by 21:00
+- Distance: 200 km (209 km) in 13h30
+- Starting from: Cutty Sark Gardens, London
+- Closing Date: Fri, 26 Feb 2027
+- Entries close at: 100 riders
+
+[Cutty Sark: The Way to the Sea - 209km](https://www.audax.uk/event-details?id=14757){target=_blank .md-button}
+
+## Kent Invicta Hilly 50
 
 [Signup: Kent Invicta Hilly 50 - Sunday 8 March 2026](https://www.audax.uk/event-details/calendar/14240-kent_invicta_hilly_50){target=_blank .md-button .md-button--primary}
 
@@ -85,7 +98,7 @@ Event Information
 - Event No: 26-190
 
 
-### The Shark
+## The Shark
 
 [Signup: The Shark - Sunday 12 April 2026](https://www.audax.uk/event-details/calendar/14316-the_shark){target=_blank .md-button .md-button--primary}
 
