@@ -142,3 +142,41 @@ Tannus Airless tyres are a modern 'solid' tyre that never goes flat. Tannus also
     I have used Tannus tyres on a 6-speed Bromtop to regularly commute over 40km per day (20km each way). They have been durable and work well in all conditions.
 
     I took of my Brompton pump and left in in my bicycle spares draw.
+<!-- TODO: WIP
+
+## Continental
+
+German engineering at its best.
+
+- GP5000: going fast, sticking to the roads and puncture protection
+- Grand Prix: a more reasonably priced version of GP5000
+- UltraSport: superior speed and traction, sacrificing a little puncture protection
+- 4Seasons: an all year round tyre, which excels in wet and colder conditions
+- Gatorskin: commuting and bike packing
+
+### Continental GP5000
+
+The best Continental tyre available.
+
+
+### Grand Prix
+
+A dependable all-round road tyre designed for comfort, reliability, and performance. The next level down from GP5000.
+
+BlackChili compound (from the GP5000 series) provides exceptional grip and efficiency, paired with a durable 3-ply casing for consistent protection and ride quality.
+
+PolyX Breaker layer offers reliable puncture protection
+
+Sizes: 28c, 30c, 32c
+
+
+### UltraSport
+
+An fast training tyre.
+
+Material: 3 * 60 TPI (180 TPU)
+
+- Weight/Size: 28c (365g), 32c (430g)
+
+
+ -->
