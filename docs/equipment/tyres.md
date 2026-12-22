@@ -16,6 +16,8 @@ On good road conditions the simplicity and performance of [Clincher tyres](#clin
 
 Riders seeking to use lower pressures, 75 PSI or lower, may find comfort benefits with [Tubeless tyres](#tubeless-tyres) especially where roads are littered with potholes and poor surfaces. Greater benefits of Tubeless come with Gravel riding and rougher terrains.
 
+[Continental](#continental), [Vittoria](), Pirelli and [Goodyear](#goodyear) are common tyre brands.
+
 ### Clincher tyres
 
 The most commonly used tyre with a long history of effective use.
@@ -142,6 +144,7 @@ Tannus Airless tyres are a modern 'solid' tyre that never goes flat. Tannus also
     I have used Tannus tyres on a 6-speed Bromtop to regularly commute over 40km per day (20km each way). They have been durable and work well in all conditions.
 
     I took of my Brompton pump and left in in my bicycle spares draw.
+
 <!-- TODO: WIP
 
 ## Continental
@@ -178,5 +181,109 @@ Material: 3 * 60 TPI (180 TPU)
 
 - Weight/Size: 28c (365g), 32c (430g)
 
+
+## Vittoria
+
+Vittoria create many of their tyre with cotton rather than nylon casings, making those tyres supple and excellent for racing.
+
+A cotton casing is less durable than a nylon or nylon composite casing, but cotton casings are lightweight and fast.
+
+- Rubino
+- Corsa
+- Corsa N.ext nylon casing variant
+- RideArmor
+
+### Rubino V
+
+An all-round road tyre offering a balance of speed, grip, and durability
+
+- Graphene and Silcia - compound is engineered for long mileage, puncture resistance, high grip and speed for everyday use.
+- 100 TPI Nylon casing - Durability. Longevity. Reliability. A reliable, puncture-resistant platform engineered for racing and long training miles alike, with thicker threads that better withstand the grind of daily intervals while still transitioning to the speed of the weekly crit series.
+- Bead Shield - Additional layer on the bead provides extra protection.
+- Anti-Puncture Belt - Designed to provide extra puncture resistance, ensuring your ride stays smooth and uninterrupted.
+- Inner shield - Extra sheet for enhanced protection ensures peace of mind wherever the road takes you.
+
+Features:
+Construction: Clincher
+Size : 28c (260g), 30c (290g), 32c (320g), 34c (350g)
+
+[Vittoria Rubino V 700x32c Fold Black Tan G2.0 Clincher Tyre - 41.99 GBP BikeParts](https://www.bikeparts.co.uk/products/vittoria-rubino-v-700x32c-fold-black-tan-g2-0-clincher-tyre){target=_blank .md-button}
+
+
+### Ride Armor II
+
+Reinforced multi-layer 100 TPI nylon
+
+Best fit: Training, commutiong, harsh roads and all weather conditions.
+
+Ultimate puncture resistance and durability for any road and weather condition
+
+The 2C Formulation Graphene + Silica ensures long mileage, puncture resistance, high grip & speed in all conditions.
+
+Durability. Longevity. Reliability. A reliable, puncture-resistant multi-layer platform engineered for long miles.
+
+Additional layer on the bead provides extra protection.
+
+Bead Protection Layer
+
+
+### Vittoria Corsa N.EXT
+
+A fast, grippy road tire that balances race-like performance with better durability and puncture protection than Vittoria’s cotton-casing Corsa tires.
+
+Its nylon casing makes it less supple than the top race models, but it’s a versatile choice for training and everyday riding; independent testing found it slightly slower than leading options such as the Continental GP5000
+
+## Goodyear
+
+A well established brand from the USA. Their Eagle ranges are popular.
+
+- Eagle F1 R Tubless
+
+
+## Thinvik
+
+
+### Zephyr
+
+A clincher tube tyre
+
+All-Road Training Tire that balances low rolling resistance, strong grip, light weight and durability. Use for daily training, racing and long rides
+
+Smooth center tread maintains high speed and low drag. Fin-shaped shoulder tread improves grip in wet conditions. Stable cornering and reliable performance on various roads
+
+Built-in Zarmor anti-puncture layer prevents cuts and slashes. Reliable for daily commuting & long-distance riding
+
+Style is similar to Continental
+
+Softer and more flexible, effectively absorbs road vibrations
+
+Larger casing area improves durability at the same weight
+
+- Size/Weight:  28c (235g), 32c (285g)
+- Material: Rubber + Kevlar fiber
+- Tred: 3 * 120 TPU
+- Sidewall 2 * 120 TPU
+- Rotation indicator
+
+
+## Chaoyang
+
+Established in 1958, CHAOYANG is a leading Chinese tire brand, manufacturing high-quality tires for bicycles, motorcycles, cars, trucks, and buses. They are the most important brand in the ZC-Rubber (Zhongce Rubber) group, a global top 9 tire manufacturer in 2025.
+
+Since 2000 CHAOYANG opened to the overseas market to support the bicycling sport. Starting with rapid OEM development for many top-level bicycle brands and then becoming a brand that makes tyres with soul.
+
+> ZC-Rubber sponsor an English Premier football club.
+
+
+### Merlin
+
+Merlin tyres (H-496) are 120 TPI
+
+[Tested](#){target=_blank .md-button}
+
+- Dino Skin Anti puncture
+- Low rolling resistance
+
+Size / Weight: 28c (274g), 30c (280g), 30c TR (345g)
 
  -->
