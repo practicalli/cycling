@@ -98,6 +98,30 @@ Event Information
 - Event No: 26-190
 
 
+## Human of Kent
+
+[Audax Event](https://www.audax.uk/event-details?id=14652){target=_blank .md-button .md-button--primary}
+
+203Km cycling event starting from Golden Green,Tonbridge. Over to Canterbury and down to the south coast.
+
+- Date: Sun, 21 Mar 2027
+- Event Opens:
+- Time: 08:00 to finish by 21:30
+- Distance: 200 km (203 km) in 13h30
+- Starting from: Golden Green,Tonbridge
+- Closing Date: Tue, 2 Mar 2027
+- Entries close at: 80 riders
+
+Event Information
+
+Speed: 15-30 km/h
+Climb: 1505m
+AAA: 0
+Category: BRM[PBP]
+Body: San Fairy Ann CC
+Audax Points: 2
+Event No: 27-34
+
 ## The Shark
 
 [Signup: The Shark - Sunday 12 April 2026](https://www.audax.uk/event-details/calendar/14316-the_shark){target=_blank .md-button .md-button--primary}
