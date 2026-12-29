@@ -196,6 +196,37 @@ Event Information
 - Audax Points: 1
 - Event No: 26-205
 
+## Dauntsey Dawdle
+
+[Audax signup](https://www.audax.uk/event-details?id=14545){target=_blank .md-button .md-button-primary}
+
+[Overnight](#dauntsey-dawdle){target=_blank .md-button}
+
+419Km cycling event starting from Raynes Park, Wimbledon area of West London
+
+An evening start with a fast first 200 overnight, riding into daylight to enjoy a slower more scenic return to base.
+
+An overnight X-rated event for experienced randonneurs. No sleeping provisions provided. All controls are 24h garages or supermarkets.
+
+Event Date and Location
+
+- Date: Sat, 22 May 2027 Add Event to my Personal Calendar
+- Time: 18:00 to finish by 21:00 (+1 days)
+- Distance: 400 km (419 km) in 27h00
+- Starting from: Raynes Park, London
+- Closing Date: Mon, 3 May 2027
+- Entries close at: 150 riders
+
+Event Information
+
+- Speed: 15-30 km/h
+- Climb: 3600m
+- AAA: 0
+- Category: BRM[PBP]
+- Body: Kingston Wheelers
+- Audax Points: 4
+- Event No: 27-297
+
 
 
 ## Aberdeenshire

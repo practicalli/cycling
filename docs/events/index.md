@@ -54,6 +54,7 @@ Most cycling clubs have social rides that are welcoming to new or less experienc
 - April 18: [Spring Onion](https://www.thesportivecollection.com/tour/2027-spring-onion/)  108km 1237m
 - April TBC: [Somerset 100 Sportive](https://www.ukvelo.co.uk/somerset_sportive.html) 162km ride stunning landscapes of the Somerset and Mendip Hills (Cheddar Gorge)
 - May 09: [Fred Whitton Challenge](sportive.md#fred-whitton) in the Lake District, with the steepest climbs in England
+- May 22: [Dawnsey Dawdle 400 Audax](./audax.md#dauntsey-dawdle)
 - July 03: [The Yorkshire Beast](https://velo29events.com/sportives/yorkshire-beast/) Thirst. 320km 5,274m
 
 - TBC: [Cobham Sportive](https://www.thesportivecollection.com/tour/2027-cobham-sportive/) 80km
