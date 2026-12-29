@@ -121,6 +121,31 @@ Category: BRM[PBP]
 Body: San Fairy Ann CC
 Audax Points: 2
 Event No: 27-34
+## Spring Flyer Cobham Surrey
+
+[Audax Event](https://www.audax.uk/event-details?id=14483){target=_blank .md-button .md-button--primary}
+
+106Km cycling event starting from Holly Hedge Carpark, Cobham, Surrey.
+
+Event Date and Location
+
+- Date: Sat, 20 Mar 2027
+- Time: 09:00 to finish by 17:28
+- Distance: 100 km (106 km) in 8h28
+- Starting from: Holly Hedge Carpark, Cobham, Surrey
+- Closing Date: Mon, 8 Mar 2027
+- Entries close at: 60 riders
+
+Event Information:
+
+- Speed: 12.5-27 km/h
+- Climb: 0m
+- AAA: 0
+- Category: BP
+- Body: South Western RC
+- Audax Points: 1
+- Event No: 27-629
+
 
 ## The Shark
 
