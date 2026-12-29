@@ -146,6 +146,43 @@ Event Information:
 - Audax Points: 1
 - Event No: 27-629
 
+## The Rye Rollercoaster
+
+[Signup: Friday 2 April 2027](https://www.audax.uk/event-details?id=14758#details){target=_blank .md-button .md-button--primary}
+
+303Km cycling event starting from Waitrose Car Park, Balham.
+
+A thrilling overnight ride, full of ups and downs to the south coast and across the High Weald.
+
+The ride starts from south London at 23:45 on Friday night, enjoying the late night sights of London life.
+
+The route soon leaves London and heads into the darkness and hills of the North Downs and the High Weald.
+
+The first control is a 24h garage in Uckfield, followed by a flatish section down to the south coast arriving at around dawn.
+
+A visit to Beachy Head is followed by a blast along the sea front to Hastings and Rye. The route then heads inland, enjoying the hills of the Weald and passing through Battle, before heading back up to London for a very well deserved pint included in the price at the pub.
+
+> X-rated ride with limited facilities, suitable for experienced randonneurs only
+
+Event Date and Location
+
+- Date: Fri, 2 Apr 2027 Add Event to my Personal Calendar
+- Time: 23:45 to finish by 19:45
+- Distance: 300 km (303 km) in 20h00
+- Starting from: Waitrose Car Park, Balham
+- Closing Date: Thu, 1 Apr 2027
+- Entries close at: 999 riders
+
+Event Information
+
+- Speed: 15-25 km/h
+- Climb: 3995m
+- AAA: 4
+- Category: BRM[PBP]
+- Body: Audax Club Hackney
+- Audax Points: 3
+- Event No: 27-488
+
 
 ## The Shark
 
