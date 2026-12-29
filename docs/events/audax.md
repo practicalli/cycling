@@ -79,7 +79,7 @@ Free food and drink available at the start/finish and half-way points.
 
 Event Date and Location
 
-- Date: Sun, 8 Mar 2026 Add Event to my Personal Calendar
+- Date: Sun, 8 Mar 2026
 - Entry: 9.00 GBP (plus 3.00 GBP for non-members)
 - Time: 09:30 to finish by 17:50
 - Distance: 100 km (100 km) in 8h20
@@ -114,13 +114,15 @@ Event Information
 
 Event Information
 
-Speed: 15-30 km/h
-Climb: 1505m
-AAA: 0
-Category: BRM[PBP]
-Body: San Fairy Ann CC
-Audax Points: 2
-Event No: 27-34
+- Speed: 15-30 km/h
+- Climb: 1505m
+- AAA: 0
+- Category: BRM[PBP]
+- Body: San Fairy Ann CC
+- Audax Points: 2
+- Event No: 27-34
+
+
 ## Spring Flyer Cobham Surrey
 
 [Audax Event](https://www.audax.uk/event-details?id=14483){target=_blank .md-button .md-button--primary}
@@ -211,22 +213,27 @@ Event Information
 GPX route available from organiser in the run up to the ride.
 
 
-### Oasts & Coasts 300km
+## Oasts & Coasts 300km
 
-[Signup: Oasts & Coast 25 April 2026](https://www.audax.uk/event-details/calendar/13542-oasts_and_coasts_300km){target=_blank .md-button .md-button--primary}
+[Signup: Oasts & Coast 24 April 2027](https://www.audax.uk/event-details?id=14670){target=_blank .md-button .md-button--primary}
 
 A long and fun ride around a big part of the Kent coast.
 
 The route includes a ride along the sea wall on the North Kent coast from Herne Bay to Birchington-on-Sea.
 
+Up and over the Ashdown Forest to Framfield, roller coasters to Battle and on to Rye.
+
+Into a head wind across the marsh to Hythe, up the Durlocks, lumps and bumps around the Kent coast for ice cream at Herne Bay.
+
+Sea wall to Whitstable with a final gentle climb up the Downs to cross the Medway for pizza at the finish.
+
 [Experience Report: Riding the Oasts & Coasts ride in 2013](experiences.md#oasts-and-coasts-300){target=_blank .md-button}
 
-- Date: Sat, 25 Apr 2026
+- Date: Sat, 24 Apr 2027
 - Time: 06:00 to finish by 02:00
 - Distance: 300 km (307 km) in 20h00
 - Starting from: Meopham
 - Distance from Bromley: 30km
-
 
 Event Information
 
@@ -238,7 +245,7 @@ Event Information
 - E-Brevet: Yes
 
 
-### Hop Gardens 100km
+## Hop Gardens 100km
 
 [Signup: Hop Gardens 100km - Sunday 10 May 2026](https://www.audax.uk/event-details/calendar/13501-hop_garden_100km){target=_blank .md-button .md-button--primary}
 
@@ -289,6 +296,64 @@ Event Information
 - Audax Points: 4
 - Event No: 27-297
 
+
+## Wander Wye
+
+[Signup: Sunday 10 May 2026](https://www.audax.uk/event-details?id=14707){target=_blank .md-button .md-button--primary}
+
+Event Date and Location
+
+- Date: Sat, 12 Jun 2027 Add Event to my Personal Calendar
+- Event Opens:
+- Time: 06:00 to finish by 22:00 (+1 days)
+- Distance: 600 km (620 km) in 40h00
+- Starting from: Raynes Park
+- Closing Date: Mon, 31 May 2027
+- Entries close at: 100 riders
+
+Event Information
+
+- Speed: 15-30 km/h
+- Climb: 5700m
+- AAA: 0
+- Category: BRM[PBP]
+- Body: Kingston Wheelers
+- Audax Points: 6
+- Event No: 27-65
+
+
+## Last Gasp 600k
+
+[Signup: Saturday 19 June 2027](https://www.audax.uk/event-details?id=14495){target=_blank .md-button .md-button--primary}
+
+614Km cycling event starting from Kings Cross-St Pancras.
+
+The route is an arc from London through the Chilterns and Cotswolds, across the Vale of Evesham and along mostly minor roads to Ironbridge.
+
+Traveling north of Birmingham over wooded Cannock Chase to Rugeley in the Trent Valley. Through Loughborough, with several motels and hotels at 360km and then the Wolds to Colsterworth, South of Grantham.
+
+Quiet Lincolnshire roads to Helpston, home of John Clare, onto quiet roads paralleling the A1.
+
+From historic St Ives you take a high quality cycle path alongside the Cambridge - St Ives Busway to Cambridge. Its mainly B-Roads to the edge of London, with Highgate being the routes final flourish.
+
+Event Date and Location:
+
+- Date: Sat, 19 Jun 2027 Add Event to my Personal Calendar
+- Time: 07:00 to finish by 23:00 (+1 days)
+- Distance: 600 km (614 km) in 40h00
+- Starting from: Kings Cross-St Pancras
+- Closing Date: Sun, 13 Jun 2027
+- Entries close at: 110 riders
+
+Event Information
+
+- Speed: 15-30 km/h
+- Climb: 4858m
+- AAA: 0
+- Category: BRM[PBP]
+- Body: Willesden CC
+- Audax Points: 6
+- Event No: 27-218
 
 
 ## Aberdeenshire
