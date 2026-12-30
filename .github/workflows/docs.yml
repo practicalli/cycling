@@ -13,13 +13,14 @@ on:
       - 'docs/**'
       - 'includes/**'
       - 'overrides/**'
-      - 'mkdocs.yaml'
       - 'zensical.toml'
     branches:
       - main
     types:
       - completed
 
+
+# Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
   contents: read
   pages: write
@@ -35,11 +36,12 @@ jobs:
       - run: echo "🐧 Job running on ${{ runner.os }} server"
       - run: echo "🐙 Using ${{ github.ref }} branch from ${{ github.repository }} repository"
 
+      - uses: actions/configure-pages@v6
       - uses: actions/checkout@v7
-      - run: echo "🐙 ${{ github.repository }} repository sparse-checkout to the CI runner."
+      - run: echo "🐙 ${{ github.repository }} repository checkout to the CI runner, default depth=1"
 
       - name: Install UV Python Package Manager
-        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           version: "latest"
           activate-environment: "false"
@@ -47,12 +49,15 @@ jobs:
           enable-cache: "auto"
       - name: "Python version to the logs"
         run: echo "Version of Python available $(python --version)"
-      - run: echo "Running Zensical Static Site Generator with Catppuccin theme"
-      - run: uvx --with catppuccin-zensical zensical build
+      - run: echo "Running Zensical Static Site Generator"
+      - run: uvx zensical build --clean
+
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
       - uses: actions/deploy-pages@v5
+        id: deployment
+
 
       # Summary
       - run: echo "🎨 built and published Zensical website"
