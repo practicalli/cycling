@@ -38,7 +38,7 @@ nav = [
     { "Choosing a bike" = "introduction/choosing-a-bike.md" },
     { "Bike Fit" = "introduction/bike-fit.md" },
 
-    { "Cycling Blog" = "posts/blog/index.md" },
+    { "Cycling Blog" = "blog/index.md" },
     { "RSS feed" = "feed_rss_created.xml" },  # posts by created date
     { "RSS feed (updated)" = "feed_rss_updated.xml" }, # posts by updated date
   ]},
@@ -328,12 +328,11 @@ provider = "google"
 property = "G-Q920HX310C"
 # ----------------------------------------------------------------------------
 
-
 # ----------------------------------------------------------------------------
 # Blog Support (blog, rss, social)
 
 [project.plugins.blog]
-match_path = "blog/posts/.*"               # path to posts that should be included in the rss feed
+# blog_dir = "blog/posts"
 post_url_format = "{date}/{slug}"
 draft = false
 draft_on_serve = true        # show drafts in local server (default true)
@@ -350,7 +349,7 @@ draft_if_future_date = true  # draft not published, but not marked as draft in l
 
 [project.plugins.rss]
 image = "https://github.com/practicalli/graphic-design/blob/live/logos/practicalli-logo.png?raw=true"
-match_path = "posts/.*"               # path to posts that should be included in the rss feed
+match_path = "blog/posts/.*"          # path to posts that should be included in the rss feed
 categories = ["categories", "tags",]  # Included in feed summary
 length = 100                          # articles to include (Default 20)
 
@@ -358,11 +357,6 @@ length = 100                          # articles to include (Default 20)
 # date_from_meta = {as_creation = "date"}  (simple format)
 # date_from_meta = { as_creation = "date.created" } # date: created: format
 # date_from_meta = { as_update = "date.updated" } # date: updated : format
-
-# Set multiple values from the front matter (or use the expanded TOML below)
-# date_from_meta = [
-#   { as_creation = "date.created",  as_update = "date.updated" },
-# ]
 
 # Use date from the front matter of each post
 [project.plugins.rss.date_from_meta]
