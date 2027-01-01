@@ -48,7 +48,7 @@ March:
 April:
 
 - [2 2027: The Rye Rollercoaster 300km](./audax.md#the-rye-rollercoaster)
-- 24: [Oats and Coasts](/events/audax.md#oasts-coasts-300km)
+- 24: [Oats and Coasts](./audax.md#oasts-coasts-300km)
 - 18: [Spring Onion](https://www.thesportivecollection.com/tour/2027-spring-onion/)  108km 1237m
 - 25 [Etape Loch Ness](https://www.etapelochness.com/) 106km ride around the beautiful Loch Ness in Scotland
 - TBC: [Somerset 100 Sportive](https://www.ukvelo.co.uk/somerset_sportive.html) 162km ride stunning landscapes of the Somerset and Mendip Hills (Cheddar Gorge)
