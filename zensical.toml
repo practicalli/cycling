@@ -66,6 +66,7 @@ nav = [
       { "Multi-Day" = "events/multi-day.md" },
       { "Ride experiences" = "events/experiences.md" },
       { "Team Rocket Plans" = "events/team-rocket.md" },
+      { "Winter-Spring 2027" = "events/winter-spring-2027.md" },
     ]},
 
   { "Routes" = [
