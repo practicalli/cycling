@@ -23,6 +23,7 @@
 - docs(routes): 🏔️ old terrys lodge hill climb
 - docs(training): 🔗 update chilblains external site, add kit and bike setup pages
 - docs(blog): 🔧✏️ configure blog and end of year review
+- docs(equipment): ✏️ tyre brand and model overviews (mostly complete)
 
 
 ### Updated

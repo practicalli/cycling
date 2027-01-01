@@ -18,7 +18,7 @@ Riders seeking to use lower pressures, 75 PSI or lower, may find comfort benefit
 
 [Continental](#continental), [Vittoria](), Pirelli and [Goodyear](#goodyear) are common tyre brands.
 
-### Clincher tyres
+## Clincher tyres
 
 The most commonly used tyre with a long history of effective use.
 
@@ -58,7 +58,7 @@ Common Size Clincher Tyre ranges: 23C to 32C
     [ThinVik Zarmor Zephyr Tyre - AliExpress](https://www.aliexpress.com/item/1005011985604214.html){target=_blank .md-button}
 
 
-### Tubeless tyres
+## Tubeless tyres
 
 Use this style of tyre when 'flat tyre' resilience is more important than the highest performance, e.g when there is an increased risk of punctures. Tubeless tyres are commonly used for gravel rides and other off-road activates.
 
@@ -104,10 +104,12 @@ Common Size tubeless tyre ranges: 30C upward (maximum size only limited by frame
 - sealant will harden quicker if a bicycle is not regularly used (or sealant replaced more often)
 
 
-!!! INFO "Tubless Compatible Vs Tubless Ready"
+??? INFO "Tubless Compatible Vs Tubless Ready"
     Tubeless Ready wheels have a solid inner surface (no holes to access spoke nipple heads), with only one hole for the valve stem.
 
-    Tubless compatible wheels require tubless rim tape fitted. Using rim tape for clincher wheels on a tubless compatible wheel will result in air and sealant leaks once the tyre is inflated (quickly leading to a defalted tyre and broken rim tape)
+    Tubless compatible wheels require a tubless rim tape to cover the holes in the wheel used to fit the spoke nipples.
+
+    Using rim tape for clincher wheels on a tubless compatible wheel will result in air and sealant leaks once the tyre is inflated. The rim tape is unlikely to last very long.
 
 
 ??? INFO "Why I'm no longer using Tubless - GCN"
@@ -117,7 +119,7 @@ Common Size tubeless tyre ranges: 30C upward (maximum size only limited by frame
     </p>
 
 
-### Solid Airless Tyres
+## Solid Airless Tyres
 
 It can take more time to fit a solid tyre initially. Once fitted though, a solid tyre requires no work until the tyre is worn (about 8,000 km).
 
@@ -140,12 +142,13 @@ Tannus Airless tyres are a modern 'solid' tyre that never goes flat. Tannus also
 
 [Tannus Airless Tyres](https://www.tannus.co.uk/collections/airless-tyres)
 
-!!! INFO "Tannus tyres on Brompton for commuting"
+??? INFO "Tannus tyres on Brompton for commuting"
     I have used Tannus tyres on a 6-speed Bromtop to regularly commute over 40km per day (20km each way). They have been durable and work well in all conditions.
 
     I took of my Brompton pump and left in in my bicycle spares draw.
 
-<!-- TODO: WIP
+
+!!! WARNING "Tyre brand descriptions are evolving"
 
 ## Continental
 
@@ -157,12 +160,17 @@ German engineering at its best.
 - 4Seasons: an all year round tyre, which excels in wet and colder conditions
 - Gatorskin: commuting and bike packing
 
+
 ### Continental GP5000
 
-The best Continental tyre available.
+[Tested](#){target=_blank .md-button}
+
+The best Continental tyre available. Suitable for professional riders or anyone who wants the maximum performance from their tyres.
 
 
 ### Grand Prix
+
+[Not Tested](#){target=_blank .md-button}
 
 A dependable all-round road tyre designed for comfort, reliability, and performance. The next level down from GP5000.
 
@@ -175,12 +183,29 @@ Sizes: 28c, 30c, 32c
 
 ### UltraSport
 
-An fast training tyre.
+[Not Tested](#){target=_blank .md-button}
+
+An fast training tyre. Not as durable as other Continental tyres with less puncture protection, but light weight and low rolling resistance.
 
 Material: 3 * 60 TPI (180 TPU)
 
 - Weight/Size: 28c (365g), 32c (430g)
 
+
+### 4Seasons
+
+[Tested](#){target=_blank .md-button}
+
+A high performance tyre for all seasons. Not quite as fast as the GP5000 in good conditions.
+
+Makes an excellent training tyre for cold and wet season riding.
+
+
+### Gatorskin
+
+[Tested](#){target=_blank .md-button}
+
+The most durable Continental tyre with excellent puncture protection.
 
 ## Vittoria
 
@@ -194,6 +219,8 @@ A cotton casing is less durable than a nylon or nylon composite casing, but cott
 - RideArmor
 
 ### Rubino V
+
+[Not Tested](#){target=_blank .md-button}
 
 An all-round road tyre offering a balance of speed, grip, and durability
 
@@ -212,6 +239,8 @@ Size : 28c (260g), 30c (290g), 32c (320g), 34c (350g)
 
 ### Ride Armor II
 
+[Not Tested](#){target=_blank .md-button}
+
 Reinforced multi-layer 100 TPI nylon
 
 Best fit: Training, commutiong, harsh roads and all weather conditions.
@@ -229,6 +258,8 @@ Bead Protection Layer
 
 ### Vittoria Corsa N.EXT
 
+[Not Tested](#){target=_blank .md-button}
+
 A fast, grippy road tire that balances race-like performance with better durability and puncture protection than Vittoria’s cotton-casing Corsa tires.
 
 Its nylon casing makes it less supple than the top race models, but it’s a versatile choice for training and everyday riding; independent testing found it slightly slower than leading options such as the Continental GP5000
@@ -237,13 +268,18 @@ Its nylon casing makes it less supple than the top race models, but it’s a ver
 
 A well established brand from the USA. Their Eagle ranges are popular.
 
+[Not Tested](#){target=_blank .md-button}
+
 - Eagle F1 R Tubless
 
 
 ## Thinvik
 
+A brand from the Asian market focused on performance, durability and lightweight tyres.
 
 ### Zephyr
+
+[Not Tested](#){target=_blank .md-button}
 
 A clincher tube tyre
 
@@ -285,5 +321,3 @@ Merlin tyres (H-496) are 120 TPI
 - Low rolling resistance
 
 Size / Weight: 28c (274g), 30c (280g), 30c TR (345g)
-
- -->
